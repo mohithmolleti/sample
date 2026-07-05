@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "1xe1rc0",
+    "createdAt": "2026-07-05T10:26:12.021Z",
+    "updatedAt": "2026-07-05T10:26:12.021Z",
+    "name": "M. Mohith Kumar",
+    "email": "admin@printarcus.com",
+    "password": "$2a$10$JQuFokc90QqLry2jwWXkvuMnRrLqOwjYFmyN2oRhstVTuM.QbSa0O",
+    "role": "admin",
+    "companyName": "PrintArcus Ltd.",
+    "phone": "+91 9014247180",
+    "address": "H.O : # 16-65/1, Kapu veedhi, Srungavarapukota, Vizianagaram, A.P - 535145"
+  },
+  {
+    "_id": "z1prfy5",
+    "createdAt": "2026-07-05T10:26:12.023Z",
+    "updatedAt": "2026-07-05T10:26:12.023Z",
+    "name": "Mohit Kumar Customer",
+    "email": "customer@printarcus.com",
+    "password": "$2a$10$gkwcQ5elcaJlGVes8kPc/ewtZA1w2XsIKMZV82Y4DUaN3Rqz52eKm",
+    "role": "customer",
+    "companyName": "MMK Universe",
+    "phone": "+91 9014247180",
+    "address": "H.O : # 16-65/1, Kapu veedhi, Srungavarapukota, Vizianagaram, A.P - 535145"
+  }
+]

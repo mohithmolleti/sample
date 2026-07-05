@@ -1,0 +1,217 @@
+[
+  {
+    "_id": "hgqyiqx",
+    "createdAt": "2026-07-05T10:26:11.375Z",
+    "updatedAt": "2026-07-05T10:26:11.376Z",
+    "name": "Business Cards",
+    "description": "Premium business cards with standard, matte, or gloss finishing. Elevate your networking game with sharp, professional colors.",
+    "basePrice": 15,
+    "estimatedDelivery": "2-3 Business Days",
+    "image": "https://images.unsplash.com/photo-1589030343991-69ea1433b941?auto=format&fit=crop&w=600&q=80",
+    "category": "Stationery",
+    "isActive": true,
+    "sizes": [
+      "Standard (3.5\" x 2.0\")",
+      "Square (2.5\" x 2.5\")",
+      "Slim (3.5\" x 1.75\")"
+    ],
+    "materials": [
+      "Standard Cardstock",
+      "Premium Linen",
+      "Recycled Kraft",
+      "Plastic Matte"
+    ],
+    "gsmOptions": [
+      300,
+      350,
+      400
+    ],
+    "finishes": [
+      "Matte",
+      "Glossy",
+      "UV Coated",
+      "Foil Stamping"
+    ],
+    "printingTypes": [
+      "Digital Offset",
+      "Letterpress",
+      "Screen Printing"
+    ]
+  },
+  {
+    "_id": "a73sgz8",
+    "createdAt": "2026-07-05T10:26:11.378Z",
+    "updatedAt": "2026-07-05T10:26:11.378Z",
+    "name": "Flyers & Pamphlets",
+    "description": "Vibrant marketing flyers to capture audience attention. Ideal for event promotions, sales sheets, and distribution campaigns.",
+    "basePrice": 25,
+    "estimatedDelivery": "3-4 Business Days",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=600&q=80",
+    "category": "Marketing",
+    "isActive": true,
+    "sizes": [
+      "A4 (8.27\" x 11.69\")",
+      "A5 (5.83\" x 8.27\")",
+      "Letter (8.5\" x 11.0\")"
+    ],
+    "materials": [
+      "Standard Gloss Text",
+      "Premium Matte Cover",
+      "Eco-friendly Bond"
+    ],
+    "gsmOptions": [
+      100,
+      130,
+      170,
+      250
+    ],
+    "finishes": [
+      "Matte",
+      "Glossy",
+      "Uncoated"
+    ],
+    "printingTypes": [
+      "Digital Offset",
+      "Laser Jet"
+    ]
+  },
+  {
+    "_id": "930japt",
+    "createdAt": "2026-07-05T10:26:11.380Z",
+    "updatedAt": "2026-07-05T10:26:11.380Z",
+    "name": "Posters",
+    "description": "Large-format high-definition prints. Perfect for shop window displays, indoor advertising, art prints, or presentation boards.",
+    "basePrice": 35,
+    "estimatedDelivery": "3-5 Business Days",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80",
+    "category": "Marketing",
+    "isActive": true,
+    "sizes": [
+      "A2 (16.5\" x 23.4\")",
+      "A1 (23.4\" x 33.1\")",
+      "Medium (18.0\" x 24.0\")",
+      "Large (24.0\" x 36.0\")"
+    ],
+    "materials": [
+      "Premium Photo Paper",
+      "Satin Poster Stock",
+      "Heavy Weight Canvas"
+    ],
+    "gsmOptions": [
+      170,
+      220,
+      300
+    ],
+    "finishes": [
+      "Satin",
+      "Glossy",
+      "Matte"
+    ],
+    "printingTypes": [
+      "Wide-Format Inkjet",
+      "Digital Offset"
+    ]
+  },
+  {
+    "_id": "5g09qv3",
+    "createdAt": "2026-07-05T10:26:11.381Z",
+    "updatedAt": "2026-07-05T10:26:11.381Z",
+    "name": "Customized T-Shirts",
+    "description": "Premium quality cotton tees customized with your brand logo, event designs, or personal quotes. Available in multiple fits.",
+    "basePrice": 20,
+    "estimatedDelivery": "5-7 Business Days",
+    "image": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=600&q=80",
+    "category": "Apparel",
+    "isActive": true,
+    "sizes": [
+      "Small (S)",
+      "Medium (M)",
+      "Large (L)",
+      "Extra Large (XL)",
+      "XXL"
+    ],
+    "materials": [
+      "100% Ring-Spun Cotton",
+      "Polyester Blend",
+      "Organic Tri-Blend"
+    ],
+    "gsmOptions": [
+      160,
+      180,
+      220
+    ],
+    "finishes": [
+      "Soft-hand Print",
+      "Standard Screen Print",
+      "Embroidery"
+    ],
+    "printingTypes": [
+      "Screen Printing",
+      "Direct to Garment (DTG)",
+      "Heat Transfer Vinyl"
+    ]
+  },
+  {
+    "_id": "l0m15g6",
+    "createdAt": "2026-07-05T10:26:11.383Z",
+    "updatedAt": "2026-07-05T10:26:11.383Z",
+    "name": "Roll-up Banners",
+    "description": "Retractable pop-up banners complete with an aluminum stand and protective carrying case. Maximum visibility at trade shows.",
+    "basePrice": 85,
+    "estimatedDelivery": "4-6 Business Days",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80",
+    "category": "Signage",
+    "isActive": true,
+    "sizes": [
+      "Standard (33\" x 80\")",
+      "Wide (39\" x 80\")",
+      "Desktop (11\" x 17\")"
+    ],
+    "materials": [
+      "13oz Blockout Vinyl",
+      "Premium PET Film (No-curl)"
+    ],
+    "gsmOptions": [
+      400,
+      450
+    ],
+    "finishes": [
+      "Matte",
+      "Satin Overlay"
+    ],
+    "printingTypes": [
+      "Latex Inkjet",
+      "UV Curable Ink"
+    ]
+  },
+  {
+    "_id": "8lf476i",
+    "createdAt": "2026-07-05T10:26:11.385Z",
+    "updatedAt": "2026-07-05T10:26:11.385Z",
+    "name": "Custom Ceramic Mugs",
+    "description": "Durable 11oz and 15oz dishwasher-safe ceramic mugs. Ideal for corporate gifts, office branding, or promotional giveaways.",
+    "basePrice": 12.5,
+    "estimatedDelivery": "4-5 Business Days",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80",
+    "category": "Gifts",
+    "isActive": true,
+    "sizes": [
+      "Standard (11 oz)",
+      "Large (15 oz)"
+    ],
+    "materials": [
+      "Ceramic",
+      "Frosted Glass",
+      "Stainless Steel Travel"
+    ],
+    "gsmOptions": [],
+    "finishes": [
+      "Glossy Glaze",
+      "Matte Paint Finish"
+    ],
+    "printingTypes": [
+      "Sublimation Transfer",
+      "Pad Printing"
+    ]
+  }
+]
